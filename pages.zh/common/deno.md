@@ -15,10 +15,10 @@
 
 `deno run --allow-net {{路径/到/文件.ts}}`
 
-- 从 URL 运行文件：
+- 将脚本及其依赖项编译为独立的可执行文件：
 
-`deno run {{https://deno.land/std/examples/welcome.ts}}`
+`deno compile {{路径/到/文件.ts}}`
 
-- 从 URL 安装可执行脚本：
+- 安装项目在 `deno.json` 或 `package.json` 中声明的依赖项：
 
-`deno install {{https://deno.land/std/examples/colors.ts}}`
+`deno install`
