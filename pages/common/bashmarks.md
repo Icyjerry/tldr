@@ -20,7 +20,7 @@
 
 `g {{bookmark_name}}`
 
-- Print a bookmarked directory's contents:
+- Print the path of a bookmarked directory:
 
 `p {{bookmark_name}}`
 
