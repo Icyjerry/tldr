@@ -7,7 +7,7 @@
 
 `caffeinate -d`
 
-- Prevent from sleeping for 1 hour (3600 seconds):
+- Prevent the display from idle sleeping for 1 hour (3600 seconds):
 
 `caffeinate -u -t 3600`
 
